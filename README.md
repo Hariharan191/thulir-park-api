@@ -101,7 +101,7 @@ Excel is fine for a small group of players on a single API instance; move to a d
 ## CI/CD
 
 `.github/workflows/ci-cd.yml` runs on every push and pull request: restore, build, test (results uploaded), publish.
-On `main` it also builds the `Dockerfile` and pushes `ghcr.io/<owner>/thulir-park-api:latest` and `:<sha>`.
+On `main` it also builds the `Dockerfile` and pushes `ghcr.io/<owner>/thulir-park-api-server:latest` and `:<sha>`.
 
 ```bash
 docker run -p 8080:8080 -v thulir-data:/app/data \
@@ -109,7 +109,7 @@ docker run -p 8080:8080 -v thulir-data:/app/data \
   -e Authentication__Google__ClientIds__0=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com \
   -e Admin__Emails__0=you@gmail.com \
   -e Cors__AllowedOrigins__0=https://your-site.example \
-  ghcr.io/<owner>/thulir-park-api:latest
+  ghcr.io/<owner>/thulir-park-api-server:latest
 ```
 
 ## Security notes
