@@ -1,0 +1,15 @@
+# .NET
+bin/
+obj/
+*.user
+TestResults/
+test-results/
+publish/
+# Excel data written by the API (contains personal data, never commit)
+src/ThulirPark.Api/data/
+*.saving.xlsx
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
