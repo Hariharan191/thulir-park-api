@@ -6,7 +6,7 @@ Thulir Park is split into three repositories:
 |---|---|
 | [thulir-park-api](https://github.com/Hariharan191/thulir-park-api) | ASP.NET Core (.NET 10) API: Google sign-in, JWT, Excel storage, paging |
 | [thulir-park-web](https://github.com/Hariharan191/thulir-park-web) | React website (the games) |
-| [thulir-park-android](https://github.com/Hariharan191/thulir-park-android) | Android app (Capacitor) that packages the website |
+| [thulir-park-android](https://github.com/Hariharan191/thulir-park-android) | Standalone Android app (React + Capacitor), its own copy of the games |
 
 ## How sign-in works
 
